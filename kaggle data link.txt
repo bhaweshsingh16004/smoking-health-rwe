@@ -1,0 +1,8 @@
+kaggle data link:
+
+import kagglehub
+
+# Download latest version
+path = kagglehub.dataset_download("sooyoungher/smoking-drinking-dataset")
+
+print("Path to dataset files:", path)
